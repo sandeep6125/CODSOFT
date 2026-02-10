@@ -1,0 +1,14 @@
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+op = input("Choose operation (+, -, *, /): ")
+
+if op == "+":
+    print("Result:", a + b)
+elif op == "-":
+    print("Result:", a - b)
+elif op == "*":
+    print("Result:", a * b)
+elif op == "/":
+    print("Result:", a / b if b != 0 else "Error")
+else:
+    print("Invalid operation")
